@@ -1,0 +1,1 @@
+[OptiPNG](http://optipng.sourceforge.net/) is recommended to optimize the output PNGs for size.
